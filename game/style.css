@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #101830; color: #e8eefc; font-family: Georgia, 'Times New Roman', serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 14px; text-align: center; }
+canvas { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 12px 40px rgba(0,0,0,.5); cursor: pointer; }
+#hud { font-size: 17px; color: #ffd98a; margin: 12px 0 8px; }
+button { font: inherit; background: #2a3a5e; color: #f2e3c8; border: 1px solid #4a5f8c; border-radius: 999px;
+  padding: 8px 18px; margin: 4px; cursor: pointer; }
+button:hover, button.active { background: #a34a6e; color: #fff; }
+.help { color: #9fb0d0; font-size: 14px; max-width: 760px; margin: 10px auto; }
